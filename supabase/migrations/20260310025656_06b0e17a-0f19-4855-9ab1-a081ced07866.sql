@@ -1,0 +1,1 @@
+UPDATE public.user_roles SET role = 'admin' WHERE user_id = 'c6893999-fec7-4a02-87ee-9db1e0e7572b'
